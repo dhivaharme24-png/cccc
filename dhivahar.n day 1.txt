@@ -1,0 +1,15 @@
+   GETTING A NUMBER
+#include <stdio.h>     
+int main(){
+int num;
+    printf("Enter an number:");
+    scanf("%d",&num);
+    return 0;
+} 
+
+
+out put:
+
+Enter an number:1
+
+=== Code Execution Successful ===
